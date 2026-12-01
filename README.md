@@ -1,4 +1,4 @@
-## [**Welcome to my Games Website**](https://0Dez.github.io/)
+## [**Welcome to my Games Website**](https://0Dec.github.io/)
 <!--
 **KenTopDeveloper/KenTopDeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
