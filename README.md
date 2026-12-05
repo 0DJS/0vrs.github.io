@@ -1,4 +1,4 @@
-## [**Welcome to Games Hub**](https://1Xak.github.io/)
+## [**Welcome to Games Hub**](https://kdevjs.github.io/)
 <!--
 **KenTopDeveloper/KenTopDeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
